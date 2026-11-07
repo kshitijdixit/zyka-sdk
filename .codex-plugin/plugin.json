@@ -39,6 +39,7 @@
       "Upscale images and video, face swap, virtual try-on and outfit swap"
     ],
     "websiteURL": "https://zyka.ai",
+    "supportURL": "https://zyka.ai/contact",
     "privacyPolicyURL": "https://zyka.ai/privacy",
     "termsOfServiceURL": "https://zyka.ai/terms-and-conditions",
     "composerIcon": "./assets/logo.png",
